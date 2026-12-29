@@ -1,0 +1,11 @@
+[package]
+name = "send-drop"
+version = "0.1.0"
+edition = "2024"
+description = "A marker for values that can be destroyed on another thread"
+repository = "https://github.com/byte-sourcerer/send-drop-rs"
+publish = false
+
+[features]
+default = ["alloc"]
+alloc = []
